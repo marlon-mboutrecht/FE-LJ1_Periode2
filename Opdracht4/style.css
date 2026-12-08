@@ -1,0 +1,44 @@
+
+body {
+    margin: 0;
+    background-color: #000;
+}
+
+.navbar {
+    min-height: 71px;
+}
+
+.hero {
+    min-height: calc(100vh - 71px);
+    background-image: url("images/kittens.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vw;
+}
+
+.hero-content {
+    width: 360px;
+    max-width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.hero-content h2 {
+    font-family: monospace;
+}
+
+.btn-info {
+    background-color: #00aeef;
+    border-color: #00aeef;
+}
+
+/* Mobiele weergave */
+@media (max-width: 576px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+}
